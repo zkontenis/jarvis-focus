@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "demo/toolkit",
+    "number": 1,
+    "title": "Python parser rejects empty input",
+    "body": "Steps to reproduce: pass an empty file. Acceptance criteria: return a clear error. $100 bounty proposal (not funded).",
+    "labels": [
+      {
+        "name": "bug"
+      }
+    ],
+    "assignees": []
+  },
+  {
+    "repo": "demo/toolkit",
+    "number": 2,
+    "title": "JavaScript API pagination",
+    "body": "Expected behavior: stable cursor. Test case: two pages.",
+    "labels": [
+      {
+        "name": "help wanted"
+      }
+    ],
+    "assignees": []
+  },
+  {
+    "repo": "demo/toolkit",
+    "number": 3,
+    "title": "Improve testing documentation",
+    "body": "Scope not yet finalized",
+    "labels": [
+      {
+        "name": "docs"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "example"
+      }
+    ]
+  }
+]
