@@ -8,7 +8,7 @@ python3 -m unittest -v
 python3 app.py scan --demo
 python3 app.py serve
 ```
-Open http://127.0.0.1:8080. The synthetic demo is clearly labelled. For a recorded live scan, open demo_snapshot.html.
+Open http://127.0.0.1:8080. The synthetic demo is clearly labelled. For a recorded live scan, open the [public interactive demo](https://zkontenis.github.io/jarvis-focus/) or demo_snapshot.html. The demo displays a snapshot of a real Sprite connector scan, not a live API endpoint.
 
 ## Fly.io
 Create a Sprites 2 sandbox, set your budget, and create a Custom API connector named github-readonly with base API URL https://api.github.com. Use a narrowly scoped GitHub fine-grained token for public read access, with an expiration date; never put it in source. Restrict connector access to the sandbox. Copy the source there, then run:
